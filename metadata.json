@@ -1,0 +1,6 @@
+{
+  "name": "Vanguard Elite",
+  "description": "An interactive introduction website for the 2026 elite campus drama visual novel 'Vanguard Elite'. Explore the luxurious campus, read student files, and uncover hidden competition behind the bright, youth-filled facade.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
